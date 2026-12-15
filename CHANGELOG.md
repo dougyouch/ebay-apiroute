@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.2](https://github.com/dougyouch/ebay-apiroute/compare/v0.4.1...v0.4.2) (2026-12-15)
+
+### Fixes
+
+- fix(codegen): regenerate clients with apiroute 2.10.1 (72b503d)
+
 ## [0.4.1](https://github.com/dougyouch/ebay-apiroute/compare/v0.4.0...v0.4.1) (2026-11-09)
 
 ### Fixes
